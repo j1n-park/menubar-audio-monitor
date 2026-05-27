@@ -1,0 +1,82 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Xcode user/workspace state
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode build products and indexes
+build/
+Build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.xcarchive
+*.xcresult
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Dependency managers
+Pods/
+Carthage/Build/
+
+# App/package artifacts generated for distribution
+*.app/
+*.dmg
+*.pkg
+*.mpkg
+*.zip
+
+# Local logs, caches, and temporary files
+*.log
+.derived-data-log-*
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+tmp/
+temp/
+.cache/
+
+# Local agent / AI-coding workflow artifacts
+.pi/
+.agent/
+.agents/
+.codex/
+.claude/
+.gemini/
+.aider*
+.cursor/
+.roo/
+*.session
+*.transcript
+agent-notes/
+agent-work/
+
+# Local environment overrides and secrets
+.env
+.env.*
+!.env.example
+
+# Project-local generated assets
+# Keep source assets in Assets.xcassets tracked; ignore generated installer icon.
+dmglogo.icns

@@ -1,0 +1,8 @@
+create-dmg \
+--volname "Menubar Audio Monitor" \
+--window-size 450 300 \
+--icon-size 100 \
+--icon "MenuBarAudioMonitor.app" 120 100 \
+--app-drop-link 320 100 \
+"MenuBarAudioMonitor.dmg" \
+"MenuBarAudioMonitor.app"
